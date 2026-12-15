@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Doubao TTS 3.0",
+        "description": "Use a Doubao Voice project API key. Setup synthesizes a short greeting and consumes quota.",
+        "data": {
+          "api_key": "API Key",
+          "voice": "Voice",
+          "speed": "Speed (0.5–2.0)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid API key.",
+      "not_granted": "Check project and voice permissions.",
+      "rate_limit": "Check rate limits and quota.",
+      "service_error": "Service rejected the request.",
+      "cannot_connect": "Service unavailable or timed out.",
+      "invalid_audio": "Incomplete audio.",
+      "invalid_input": "Check voice, text and speed."
+    },
+    "abort": {
+      "already_configured": "Already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Doubao TTS 3.0",
+        "data": {
+          "voice": "Voice",
+          "speed": "Speed (0.5–2.0)"
+        }
+      }
+    }
+  }
+}

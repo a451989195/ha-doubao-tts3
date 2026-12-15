@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Doubao TTS 3.0",
+        "description": "使用豆包语音项目 API Key。提交时会合成“你好”并消耗额度。",
+        "data": {
+          "api_key": "API Key",
+          "voice": "音色",
+          "speed": "语速倍率（0.5–2.0）"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "API Key 无效。",
+      "not_granted": "当前项目没有所选 3.0 资源或音色权限。",
+      "rate_limit": "请求受限，请检查额度与并发。",
+      "service_error": "合成服务拒绝请求，请检查模型与音色。",
+      "cannot_connect": "连接超时或服务不可用。",
+      "invalid_audio": "未收到完整音频。",
+      "invalid_input": "检查音色、文本及语速。"
+    },
+    "abort": {
+      "already_configured": "已配置。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Doubao TTS 3.0",
+        "data": {
+          "voice": "音色",
+          "speed": "语速倍率（0.5–2.0）"
+        }
+      }
+    }
+  }
+}

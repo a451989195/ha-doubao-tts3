@@ -1,0 +1,12 @@
+{
+  "domain": "doubao_tts3",
+  "name": "Doubao TTS 3.0",
+  "codeowners": ["@a451989195"],
+  "config_flow": true,
+  "documentation": "https://github.com/a451989195/ha-doubao-tts3",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/a451989195/ha-doubao-tts3/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

@@ -1,8 +1,8 @@
 # 豆包语音合成 3.0 · Home Assistant
 
-让 **Assist 用中文回答**，也可以让支持播放网络音频的音箱朗读自动化消息。集成使用火山引擎 Doubao Seed-TTS 3.0，提供 8 种音色、0.5–2.0 倍语速和 24 kHz MP3 输出。
+让 **Assist 用中文回答**，也可以让支持播放网络音频的音箱朗读自动化消息。集成使用火山引擎 Doubao Seed-TTS 3.0，支持 Home Assistant 流式分块交付（首块到达即开始播放，异常时首块前自动整段兜底重试），提供 8 种音色、0.5–2.0 倍语速和 24 kHz MP3 输出。
 
-[下载安装包](https://github.com/a451989195/ha-doubao-tts3/releases/download/v1.0.0/doubao_tts3-v1.0.0.zip) · [接入 Assist](#接入-assist) · [音箱试听](#音箱试听) · [常见问题](#常见问题) · [反馈问题](https://github.com/a451989195/ha-doubao-tts3/issues)
+[下载安装包](https://github.com/a451989195/ha-doubao-tts3/releases/download/v1.1.0/doubao_tts3-v1.1.0.zip) · [接入 Assist](#接入-assist) · [音箱试听](#音箱试听) · [常见问题](#常见问题) · [反馈问题](https://github.com/a451989195/ha-doubao-tts3/issues)
 
 > 这是社区维护的云端 TTS 集成，只负责把文字读出来。已有的语音识别、对话助手和其他 TTS 可以继续使用。仅做消息播报时，无需配置大语言模型或麦克风。
 
@@ -40,7 +40,7 @@ https://github.com/a451989195/ha-doubao-tts3
 
 ### 方式二 · 手动安装 ZIP
 
-1. 从 [Releases](https://github.com/a451989195/ha-doubao-tts3/releases/latest) 下载附件 `doubao_tts3-v1.0.0.zip`。解压后找到 `custom_components/doubao_tts3`。如果下载的是 GitHub 生成的 Source code，请先打开最外层项目目录。
+1. 从 [Releases](https://github.com/a451989195/ha-doubao-tts3/releases/latest) 下载附件 `doubao_tts3-v1.1.0.zip`。解压后找到 `custom_components/doubao_tts3`。如果下载的是 GitHub 生成的 Source code，请先打开最外层项目目录。
 2. 找到 HA 的 `configuration.yaml` 所在目录。将解压出的 `doubao_tts3` 文件夹复制到该目录的 `custom_components` 下。目录不存在时先创建，保留已有其他集成。
 3. 检查路径后重启 Home Assistant。无需编辑 `configuration.yaml`。
 
